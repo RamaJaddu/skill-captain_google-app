@@ -2,13 +2,14 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebas
 import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js';
 
 // Firebase configuration
+
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_AUTH_DOMAIN",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_STORAGE_BUCKET",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyB349sBSL5lTofMHvgTShiA5278fuK2pJ8",
+  authDomain: "sign-in-7c4c9.firebaseapp.com",
+  projectId: "sign-in-7c4c9",
+  storageBucket: "sign-in-7c4c9.firebasestorage.app",
+  messagingSenderId: "829279211876",
+  appId: "1:829279211876:web:e57ac2f473c83bad06ea71"
 };
 
 // Initialize Firebase
